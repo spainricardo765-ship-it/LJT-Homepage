@@ -52,31 +52,31 @@ My name is shown in **bold** in the author lists. A separate list is also availa
 
 ### 2025
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**<br />
+1. **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond]({{ base_path }}/publication/synlogic/)**<br />
    **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.<br />
    *arXiv*, 2025. **First author.** GitHub code repository available.
 
-2. **On the Perception Bottleneck of VLMs for Chart Understanding**<br />
+2. **[On the Perception Bottleneck of VLMs for Chart Understanding]({{ base_path }}/publication/perception-bottleneck-chart-understanding/)**<br />
    **Junteng Liu**, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.<br />
    *arXiv*, 2025. **First author.** GitHub code repository: **Vision4Chart**.
 
 ### 2024
 
-3. **On the Universal Truthfulness Hyperplane Inside LLMs**<br />
+3. **[On the Universal Truthfulness Hyperplane Inside LLMs]({{ base_path }}/publication/universal-truthfulness-hyperplane/)**<br />
    **Junteng Liu**, Shiqi Chen, Yu Cheng, Junxian He.<br />
    *EMNLP 2024*. **First author.** GitHub code repository: **Universal_Truthfulness_Hyperplane**.
 
-4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**<br />
+4. **[In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation]({{ base_path }}/publication/in-context-sharpness-alerts/)**<br />
    Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.<br />
    *ICML 2024*. Co-author.
 
 ### 2023
 
-5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**<br />
+5. **[C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models]({{ base_path }}/publication/c-eval/)**<br />
    Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.<br />
    *NeurIPS 2023*. Co-author.
 
-6. **Composing Parameter-Efficient Modules with Arithmetic Operations**<br />
+6. **[Composing Parameter-Efficient Modules with Arithmetic Operations]({{ base_path }}/publication/composing-parameter-efficient-modules/)**<br />
    Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He.<br />
    *NeurIPS 2023*. Co-author.
 
